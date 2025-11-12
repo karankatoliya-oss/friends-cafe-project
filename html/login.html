@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>friends cafe Login</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body,
+        html {
+            height: 100%;
+            font-family: Arial, sans-serif;
+            background: url('/media/fast food 1img.webp') center/cover no-repeat;
+        }
+
+        .login-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100%;
+            backdrop-filter: blur(10px);
+        }
+
+        .login-box {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 2rem;
+            border-radius: 12px;
+            width: 90%;
+            max-width: 400px;
+            color: #afd9a7;
+        }
+
+        .login-box h1 {
+            margin-bottom: 1.5rem;
+            text-align: center;
+            color: #c5edb6;
+        }
+
+        .login-box label {
+            display: block;
+            margin-bottom: .4rem;
+            font-size: 1.1rem;
+        }
+
+        .login-box input[type="email"],
+        .login-box input[type="password"] {
+            width: 100%;
+            padding: .8rem;
+            margin-bottom: 1.2rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+
+        .toggle-pass {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .toggle-pass input {
+            flex: 1;
+        }
+
+        .toggle-pass .show-btn {
+            position: absolute;
+            right: 10px;
+            background: none;
+            border: none;
+            color: #c5edb6;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .login-box button[type="submit"] {
+            width: 100%;
+            padding: .9rem;
+            background: #afcfa9;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            color: #022d09;
+            cursor: pointer;
+            transition: background .3s;
+        }
+
+        .login-box button[type="submit"]:hover {
+            background: #c5edb6;
+        }
+
+        .login-box .extras {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.9rem;
+        }
+
+        .login-box .extras a {
+            color: #ceeec3;
+            text-decoration: none;
+        }
+
+        .error {
+            color: #ff6b6b;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            display: none;
+        }
+
+        @media (max-width: 480px) {
+            .login-box {
+                padding: 1.5rem;
+            }
+
+            .login-box h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-container">
+        <form class="login-box" id="loginForm">
+            <h1>Login</h1>
+
+            <div class="error" id="errorMsg">All fields are required.</div>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" required placeholder="you@example.com" />
+
+            <label for="password">Password</label>
+            <div class="toggle-pass">
+                <input type="password" id="password" required placeholder="••••••••" />
+                <button type="button" class="show-btn" id="togglePassword">Show</button>
+            </div>
+
+            <div class="extras">
+                <div><input type="checkbox" id="remember" /> <label for="remember">Remember me</label></div>
+                <a href="#">Forgot?</a>
+            </div>
+
+            <button   href="/karan2.html" type="submit">Log In</button>
+        </form>
+    </div>
+
+    <script>
+        const togglePass = document.getElementById('togglePassword');
+        const pwdInput = document.getElementById('password');
+        togglePass.onclick = () => {
+            const type = pwdInput.type === 'password' ? 'text' : 'password';
+            pwdInput.type = type;
+            togglePass.textContent = type === 'text' ? 'Hide' : 'Show';
+        }
+
+        document.getElementById('loginForm').addEventListener('submit', e => {
+            e.preventDefault();
+            const email = document.getElementById('email').value.trim();
+            const pwd = pwdInput.value.trim();
+            const err = document.getElementById('errorMsg');
+            if (!email || !pwd) {
+                err.style.display = 'block';
+            } else {
+                err.style.display = 'none';
+                alert('Form submitted! Email: ' + email);
+                // Add actual form submission logic here
+            }
+        });
+    </script>
+
+</body>
+
+</html>

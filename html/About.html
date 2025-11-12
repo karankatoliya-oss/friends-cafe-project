@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Friends Cafe</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #fff;
+            color: #333;
+            line-height: 1.5;
+            padding: 0 1rem;
+        }
+
+        h1 {
+            text-align: center;
+            background: orange;
+            color: #fff;
+            padding: 1rem;
+            font-size: 2rem;
+            box-shadow: 1px 1px rgba(0, 0, 0, 0.2);
+            margin: 1rem 0;
+        }
+
+        .about,
+        .main {
+            background: #f5f5f5;
+            border-radius: 8px;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            box-shadow: 1px 1px rgba(0, 0, 0, 0.1);
+        }
+
+        .about pre,
+        .main pre {
+            white-space: pre-wrap;
+            font-family: inherit;
+            font-size: 1rem;
+            color: #555;
+        }
+
+        .social {
+            text-align: center;
+            margin-bottom: 1rem;
+        }
+
+        .social img {
+            width: 40px;
+            height: 40px;
+            margin: 0 0.5rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background: orange;
+            color: #fff;
+            border-top: 2px solid #ccc;
+            margin-top: 1rem;
+        }
+
+        /* Responsive typography & containers */
+        @media (min-width: 600px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            .about pre,
+            .main pre {
+                font-size: 1.1rem;
+            }
+        }
+
+        @media (min-width: 900px) {
+            h1 {
+                font-size: 3rem;
+            }
+
+            .container {
+                max-width: 800px;
+                margin: 0 auto;
+            }
+
+            .about,
+            .main {
+                padding: 2rem;
+            }
+
+            .about pre,
+            .main pre {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>About</h1>
+
+        <section class="about">
+            <pre>
+Café Coffee Day, a part of Coffee Day Global Limited, is India’s favourite hangout for coffee and conversations...
+      </pre>
+        </section>
+
+        <div class="social">
+            <img src="/media/download.png" alt="Download icon" />
+            <img src="/media/insta img.webp" alt="Instagram icon" />
+            <img src="/media/twitter img" alt="Twitter icon" />
+            <img src="/media/facebook img.png" alt="Facebook icon" />
+        </div>
+
+        <section class="main">
+            <pre>
+Cafe Menu | Food For Mood | Hot | Classic | All-Time | Chillers | All-Day Delights | Sweet Tooth | Nutritional Info
+      </pre>
+        </section>
+
+        <footer>
+            <p>© 2025 Friends Cafe. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+
+</html>
